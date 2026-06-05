@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simulacion RS485 a ThingsBoard
 
 Firmware ESP-IDF para un ESP32-C6 que simula la solicitud periodica de datos por RS485 y publica la respuesta como telemetria en ThingsBoard.
@@ -47,3 +48,6 @@ idf.py build
 ```
 
 Si el proyecto se movio de carpeta, elimina o regenera `build/` antes de compilar para evitar rutas antiguas en `CMakeCache.txt`.
+=======
+Based in: https://github.com/BRAYANPISSO02/Wi-Fi-HaLow-IoT-Telemetry-Gateway-for-DLMS-COSEM-Smart-Meters?tab=readme-ov-file#-estructura-del-repositorio
+>>>>>>> 2007757561f42100fb8707809f1a6776a149b17d
