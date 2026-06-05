@@ -1,18 +1,19 @@
 idf_component_register(
-    SRCS "main.c"
-    INCLUDE_DIRS "."
+    SRCS
+        "main.c"
+        "board_io.c"
+        "wifi_manager.c"
+        "thingsboard.c"
+        "rs485_simulator.c"
+        "telemetry_pipeline.c"
+    INCLUDE_DIRS "include"
     REQUIRES
-        wifi_provisioning
         nvs_flash
         esp_netif
         esp_wifi
-        lwip
         esp_event
         driver
-        esp_timer
         esp_system
-        esp_eth
-        esp_http_server
         mqtt
         json
 )

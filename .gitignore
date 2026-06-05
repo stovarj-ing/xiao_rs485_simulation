@@ -13,6 +13,7 @@ env/
 .env
 
 # --- C++ / ARDUINO / ESP32 (Si usas PlatformIO o Arduino) ---
+build/
 .pio/
 debug/
 *.hex
